@@ -1,41 +1,37 @@
-## 👋 About Me
+# 💫 About Me:
+Senior iOS Developer with 7+ years of experience building secure, modular, and high-performance mobile apps — mainly in the banking sector (Banco Azteca, Openbank) and connected health SDKs (BLE & LoopKit).
 
-- 👋 Hi, I’m @viktorHbenitez
-- 👀 I’m interested in modern iOS development, Bluetooth medical devices, and clean architecture.
-- 🌱 I’m currently learning advanced SwiftUI, BluetoothCore 5.3, and LoopKit SDK extensions.
-- 💞️ I’m looking to collaborate on open-source diabetes management and digital health applications.
-- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/viktorHbenitez/) | [GitHub](https://github.com/viktorHbenitez)
+- 🔭 Currently working on modernizing the **Open Bank Mexico** app (Cards & Loans), focusing on SwiftUI, Combine, and Clean Architecture.
+- 🌱 Currently learning **agentic engineering workflows**: AI Agents, Spec-Driven Design, Git Worktrees, Skills, MCP servers, CLIs, Hooks, Plugins, Custom Commands, Routines, Ollama, and Staging/Prod deployments.
+- 🎓 Completed: **Anthropic — Claude Academy: AI Fluency: Framework and foundations** (Dec 2026).
+- 📚 Currently taking a **Claude Code** course covering the agent lifecycle, token/context management, Spec-Driven Design, custom skills/commands/hooks, MCP servers, multi-agent orchestration, security auditing, and production deployment.
+- 💬 Ask me about **Swift, AI Fluency, Claude Code, Spec-Driven Design, AI Agents, Skills, Hooks, and MCP servers**.
+- ⚡ Focus: high test coverage (85%–90%), scalable architectures, accessibility, and integrating AI tools (GitHub Copilot, Globant Enterprise AI, Devin) into daily iOS workflows.
+- 📫 How to reach me: **viktorhugo1526@gmail.com**
+- 📍 Based in Mexico
 
-- Welcome to my GitHub profile!  
-I am an experienced iOS developer focused on building high-quality, maintainable, and extensible applications using modern Apple technologies.
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victorhugo-benitez)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:viktorhugo1526@gmail.com)
+
+# 💻 Tech Stack:
+
+![Swift](https://img.shields.io/badge/Swift_5.9%2F6.0-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![SwiftUI](https://img.shields.io/badge/SwiftUI-0052CC?style=for-the-badge&logo=swift&logoColor=white) ![UIKit](https://img.shields.io/badge/UIKit-2396F3?style=for-the-badge&logo=apple&logoColor=white) ![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
+
+![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-2E3440?style=for-the-badge) ![MVVM](https://img.shields.io/badge/MVVM-4C566A?style=for-the-badge) ![VIPER](https://img.shields.io/badge/VIPER-4C566A?style=for-the-badge) ![MVP](https://img.shields.io/badge/MVP-4C566A?style=for-the-badge) ![Combine](https://img.shields.io/badge/Combine-F05138?style=for-the-badge&logo=swift&logoColor=white) ![Async/Await](https://img.shields.io/badge/Async%2FAwait-5E81AC?style=for-the-badge) ![GCD](https://img.shields.io/badge/GCD-5E81AC?style=for-the-badge)
+
+![XCTest](https://img.shields.io/badge/XCTest-147EFB?style=for-the-badge&logo=xcode&logoColor=white) ![Swift Testing](https://img.shields.io/badge/Swift_Testing-F05138?style=for-the-badge&logo=swift&logoColor=white) ![Swinject](https://img.shields.io/badge/Swinject-3B4252?style=for-the-badge) ![SwiftLint](https://img.shields.io/badge/SwiftLint-F05138?style=for-the-badge&logo=swift&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white) ![Appium](https://img.shields.io/badge/Appium-662D91?style=for-the-badge&logo=appium&logoColor=white)
+
+![Tuist](https://img.shields.io/badge/Tuist-6E56CF?style=for-the-badge) ![SPM](https://img.shields.io/badge/SPM-F05138?style=for-the-badge&logo=swift&logoColor=white) ![CocoaPods](https://img.shields.io/badge/CocoaPods-EE3322?style=for-the-badge&logo=cocoapods&logoColor=white) ![BLE](https://img.shields.io/badge/BluetoothCore_5.3_(BLE)-0082FC?style=for-the-badge&logo=bluetooth&logoColor=white) ![LoopKit](https://img.shields.io/badge/LoopKit-2B6CB0?style=for-the-badge) ![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Bitbucket](https://img.shields.io/badge/Bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
+
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white) ![Globant Enterprise AI](https://img.shields.io/badge/Globant_Enterprise_AI-BFD730?style=for-the-badge&logoColor=black) ![Devin](https://img.shields.io/badge/Devin-1A1A1A?style=for-the-badge) ![Claude Code](https://img.shields.io/badge/Claude_Code_(Learning)-D97757?style=for-the-badge&logo=anthropic&logoColor=white) ![MCP](https://img.shields.io/badge/MCP_(Learning)-333333?style=for-the-badge) ![Ollama](https://img.shields.io/badge/Ollama_(Learning)-000000?style=for-the-badge&logo=ollama&logoColor=white)
+
+![Objective-C](https://img.shields.io/badge/OBJECTIVE--C-%233A95E3.svg?style=for-the-badge&logo=apple&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Stylus](https://img.shields.io/badge/stylus-%23ff6347.svg?style=for-the-badge&logo=stylus&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Ionic](https://img.shields.io/badge/Ionic-%233880FF.svg?style=for-the-badge&logo=Ionic&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=for-the-badge&logo=sketch&logoColor=black) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33.svg?style=for-the-badge&logo=playwright&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
+
+# 📊 Most Used Languages:
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=viktorHbenitez&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact&exclude_repo=cursoIonic,ionicApp2,IonicApp1,generatorWorkflowMaster,formularioBootstrap,cursoIntroPHP,CurriculumWebApp,ConexionPHP,Proyecto-pokedex)
 
 ---
+[![](https://komarev.com/ghpvc/?username=viktorHbenitez&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 👨‍💻 Career Summary
-
-A proactive team player focused on the organization, design, and development of information technology applications, I have over 4.5 years of professional experience as an iOS Developer. My background includes developing applications for banks and retailers, consistently applying SOLID principles, clean architecture, and design patterns to create scalable software. I combine a strong theoretical foundation with effective communication, adaptability, and a proactive approach within teams and organizations.
-
----
-
-## 🛠️ Summary of Qualifications
-
-**Experienced In:**
-- SOLID Principles
-- Swift (Swift 5.9+)
-- UIKit & SwiftUI
-- Architectural Patterns: MVP, MVVM, VIPER
-- Clean Architecture
-- GIT, GitHub, Bitbucket
-- Design Patterns
-- GCD / Async-Await
-- Combine
-- Unit Testing & Test Coverage
-- CI/CD
-- SCRUM, JIRA
-- Accessibility
-
-
-<!---
-viktorHbenitez/viktorHbenitez is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->

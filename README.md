@@ -32,6 +32,6 @@ Senior iOS Developer with 7+ years of experience building secure, modular, and h
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=viktorHbenitez&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact&exclude_repo=cursoIonic,ionicApp2,IonicApp1,generatorWorkflowMaster,formularioBootstrap,cursoIntroPHP,CurriculumWebApp,ConexionPHP,Proyecto-pokedex)
 
 ---
-[![](https://komarev.com/ghpvc/?username=viktorHbenitez&icon=0&color=0)](https://visitcount.itsvg.in)
+[![](https://komarev.com/ghpvc/?username=viktorHbenitez&color=0e75b6&style=for-the-badge)](https://komarev.com/ghpvc/?username=viktorHbenitez)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->

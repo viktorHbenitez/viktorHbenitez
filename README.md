@@ -16,7 +16,7 @@ Senior iOS Developer with 7+ years of experience building secure, modular, and h
 
 # 💻 Tech Stack:
 
-![Swift](https://img.shields.io/badge/Swift_5.9%2F6.0-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![SwiftUI](https://img.shields.io/badge/SwiftUI-0052CC?style=for-the-badge&logo=swift&logoColor=white) ![UIKit](https://img.shields.io/badge/UIKit-2396F3?style=for-the-badge&logo=apple&logoColor=white) ![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![SwiftUI](https://img.shields.io/badge/SwiftUI-0052CC?style=for-the-badge&logo=swift&logoColor=white) ![UIKit](https://img.shields.io/badge/UIKit-2396F3?style=for-the-badge&logo=apple&logoColor=white) ![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
 
 ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-2E3440?style=for-the-badge) ![MVVM](https://img.shields.io/badge/MVVM-4C566A?style=for-the-badge) ![VIPER](https://img.shields.io/badge/VIPER-4C566A?style=for-the-badge) ![MVP](https://img.shields.io/badge/MVP-4C566A?style=for-the-badge) ![Combine](https://img.shields.io/badge/Combine-F05138?style=for-the-badge&logo=swift&logoColor=white) ![Async/Await](https://img.shields.io/badge/Async%2FAwait-5E81AC?style=for-the-badge) ![GCD](https://img.shields.io/badge/GCD-5E81AC?style=for-the-badge)
 
